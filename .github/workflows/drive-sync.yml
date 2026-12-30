@@ -1,0 +1,63 @@
+name: Publish PressLab from Google Drive
+on:
+  schedule:
+    - cron: '3-58/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      rebuild:
+        type: boolean
+        description: Recheck every package and rebuild Pages
+        default: false
+  push:
+    branches: [main]
+    paths: ['.github/presslab/**']
+permissions:
+  contents: write
+  id-token: write
+  pages: write
+concurrency:
+  group: presslab-drive-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository_id == '1511366677' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Read the publisher and current catalog
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: .github/presslab
+          persist-credentials: true
+      - name: Request temporary read-only access
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
+        id: drive
+        with:
+          workload_identity_provider: ${{ secrets.PRESSLAB_IDENTITY_PROVIDER }}
+          service_account: ${{ secrets.PRESSLAB_DRIVE_READER }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/drive.readonly
+          create_credentials_file: false
+          export_environment_variables: false
+      - name: Check for new or edited exercise packages
+        id: sync
+        if: hashFiles('.github/presslab/sync.py') != ''
+        env:
+          DRIVE_TOKEN: ${{ steps.drive.outputs.access_token }}
+          FORCE_REBUILD: ${{ inputs.rebuild }}
+        run: python3 -B .github/presslab/sync.py
+      - name: Publish validated changes
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse -A -- media models latest.json library.json .github/presslab/catalog-state.json
+          git commit -m "Refresh PressLab exercises from Drive"
+          git push origin HEAD:main
+      - name: Deploy the new Pages version
+        if: steps.sync.outputs.changed == 'true' || inputs.rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
