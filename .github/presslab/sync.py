@@ -56,11 +56,9 @@ def request(path, query, limit):
         time.sleep(2 ** attempt)
 
 
-def listing():
-    # The dedicated service account owns no files. List its visible metadata in pages,
-    # then follow parent IDs only under our three roots. Never download shortcuts or code.
+def list_files(condition):
     result = []
-    query = dict(q='trashed = false', spaces='drive', pageSize=1000, corpora='user',
+    query = dict(q='trashed = false and (' + condition + ')', spaces='drive', pageSize=1000, corpora='user',
                  supportsAllDrives='true', includeItemsFromAllDrives='true',
                  fields='nextPageToken,incompleteSearch,files(id,name,mimeType,parents,size,md5Checksum)')
     while True:
@@ -71,6 +69,34 @@ def listing():
         if not data.get('nextPageToken'):
             return result
         query['pageToken'] = data['nextPageToken']
+
+
+def listing():
+    # A user's general Drive listing may omit descendants of a shared folder.
+    # Discover the three known roots, then explicitly request their children.
+    roots = [f for f in list_files(f"mimeType = '{FOLDER}'")
+             if hashlib.sha256(f['id'].encode()).hexdigest() in ROOTS]
+    result = list(roots)
+    parents = [f['id'] for f in roots]
+    counts = []
+    for depth in range(4):  # categories, exercises, assets/versions, version assets
+        children = {}
+        for offset in range(0, len(parents), 20):
+            batch = parents[offset:offset+20]
+            if not all(re.fullmatch('[A-Za-z0-9_-]+', key) for key in batch):
+                raise ValueError('Unexpected Drive folder identifier')
+            condition = ' or '.join(f"'{key}' in parents" for key in batch)
+            for item in list_files(condition):
+                if not set(item.get('parents', ())).intersection(batch):
+                    raise ValueError('Drive returned an entry without its expected parent')
+                children[item['id']] = item
+        result.extend(children.values())
+        parents = [key for key, f in children.items() if f['mimeType'] == FOLDER
+                   and (depth == 0 or (depth == 1 and catalog.SLUG.fullmatch(f['name']))
+                        or (depth == 2 and re.fullmatch('v[0-9]{1,8}', f['name'])))]
+        counts.append(len(children))
+    report(f'Drive scan found {len(roots)} source folders and {counts} entries by depth.')
+    return result
 
 
 def signature(group, rank, files):
@@ -160,7 +186,10 @@ def sync(repo, rows, fetch=download, force=False, checkout=None):
         if state.get('connected'):
             raise RuntimeError('Previously connected source folder unavailable')
         return False
-    if not all(any(pkg[0] == group for pkg in available.values()) for group in roots):
+    counts = {catalog.GROUPS[group]: sum(pkg[0] == group for pkg in available.values())
+              for group in sorted(roots)}
+    report('Complete packages in Drive: ' + ', '.join(f'{n} {g}' for g, n in counts.items()))
+    if not all(counts.values()):
         raise ValueError('Missing complete exercise packages in a source group')
 
     old = state['packages']
