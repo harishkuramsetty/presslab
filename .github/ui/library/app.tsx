@@ -31,7 +31,10 @@ import './app.css'
 import './studio.css'
 
 declare const __PAGES__: boolean
-const embedded=__PAGES__&&new URLSearchParams(location.search).has('embed')
+const offlineRoute=location.protocol==='file:'&&(window as any).presslabRoute
+const pageSearch=offlineRoute?offlineRoute.split('#')[0]:location.search
+const pageHash=()=>offlineRoute?'#'+offlineRoute.split('#')[1]:location.hash
+const embedded=__PAGES__&&new URLSearchParams(pageSearch).has('embed')
 if(__PAGES__&&!embedded) enableInstallation()
 if(embedded) document.documentElement.classList.add('embedded')
 const groups = ['All', 'Gym', 'Home', 'Yoga']
@@ -329,7 +332,7 @@ function Player({ ex, who, setWho, clip, pair, setPair }) {
           <div className="cue">
             <span>Coach cue</span>
             {cue.note || clip.note}
-            {(!embedded&&!!window.speechSynthesis||embedded&&new URLSearchParams(location.search).has('speech'))&&<button className="speakCue" aria-pressed={voice} onClick={()=>{if(voice){if(embedded)nativeSend('stopCue');else window.speechSynthesis?.cancel()}speak(!voice)}}>{voice?'Voice on':'Voice off'}</button>}
+            {(!embedded&&!!window.speechSynthesis||embedded&&new URLSearchParams(pageSearch).has('speech'))&&<button className="speakCue" aria-pressed={voice} onClick={()=>{if(voice){if(embedded)nativeSend('stopCue');else window.speechSynthesis?.cancel()}speak(!voice)}}>{voice?'Voice on':'Voice off'}</button>}
           </div>
         </>
       )}
@@ -461,7 +464,7 @@ function PublicFiles({ex}){
 }
 function Content({ items, pending, status, onSync, detail=null }) {
   const fromHash = () =>
-    items.find((x) => x.id === location.hash.slice(1)) ||
+    items.find((x) => x.id === pageHash().slice(1)) ||
     items.find((x) => x.id === 'barbell-bench-press') ||
     items[0]
   const [ex, pick] = useState(()=>detail||fromHash()),
@@ -879,7 +882,7 @@ function Content({ items, pending, status, onSync, detail=null }) {
 function App() {
   const [data, set] = useState<any>(null),
     [failure, fail] = useState(false)
-  const [slug,change]=useState(location.hash.slice(1))
+  const [slug,change]=useState(pageHash().slice(1))
   const [detail,show]=useState<any>(null)
   function refresh() {
     fail(false)
@@ -890,11 +893,15 @@ function App() {
         set(d)
         fail(false)
       })
-      .catch(() => fail(true))
+      .catch(() => {
+        const saved = __PAGES__ && stored('presslab.directory',null)
+        if(saved?.items?.length){set(saved);fail(false)}
+        else fail(true)
+      })
   }
   useEffect(()=>{
     if(!__PAGES__){refresh();return}
-    const route=()=>{change(location.hash.slice(1));fail(false);window.scrollTo(0,0)}
+    const route=()=>{change(pageHash().slice(1));fail(false);window.scrollTo(0,0)}
     window.addEventListener('hashchange',route)
     if(!embedded)refresh()
     return ()=>window.removeEventListener('hashchange',route)
@@ -908,7 +915,7 @@ function App() {
       return
     }
     const controller=new AbortController()
-    const revision=embedded?new URLSearchParams(location.search).get('v'):current.revision
+    const revision=embedded?new URLSearchParams(pageSearch).get('v'):current.revision
     fetch('./media/'+slug+'/detail.json?v='+encodeURIComponent(revision||Date.now()),{signal:controller.signal})
       .then(r=>{if(!r.ok)throw Error();return r.json()})
       .then(ex=>{

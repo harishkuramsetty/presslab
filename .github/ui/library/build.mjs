@@ -35,7 +35,7 @@ if(pages){
  await writeFile(outdir+'/index.html',directory)
  const training=await readFile('library/train.html','utf8')
  await writeFile(outdir+'/train.html',training)
- const shell=['./','./train.html','./plate.webp','./mark.svg','./condensed.woff2',...Array.from(directory.matchAll(/"(\.\/directory\.(?:css|js)\?v=[a-f0-9]+)"/g),match=>match[1])]
+ const shell=['./','./library.json','./train.html','./plate.webp','./mark.svg','./condensed.woff2',...Array.from(directory.matchAll(/"(\.\/directory\.(?:css|js)\?v=[a-f0-9]+)"/g),match=>match[1])]
  const revision=createHash('sha256').update(directory+html+training).digest('hex').slice(0,16)
  const sw=(await readFile('library/pwa/sw.js','utf8')).replace('__DIRECTORY__',JSON.stringify(shell)).replace('__REVISION__',revision)
  await writeFile(outdir+'/sw.js',sw)
