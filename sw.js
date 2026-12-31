@@ -1,8 +1,8 @@
 // Scope all storage to this GitHub Pages project. Never prefetch an exercise or the 3D viewer.
-const shell='presslab-ui-e93cf269f8393b0a'
+const shell='presslab-ui-41e7bebc7e8fe832'
 const assets='presslab-visited-v1'
 const base=self.registration.scope
-const directory=["./","./mark.svg","./condensed.woff2","./directory.css?v=acb534a99512","./directory.js?v=6ba87484f8a4"]
+const directory=["./","./plate.webp","./mark.svg","./condensed.woff2","./directory.css?v=a95ef9d1d95c","./directory.js?v=e1b8438d0841"]
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
     const cache=await caches.open(shell)
@@ -35,7 +35,7 @@ self.addEventListener('fetch', event=>{
   const content=/^(models\/[0-9a-f]{24}\.bin|media\/[a-z0-9-]+\/[a-z0-9.-]+\.(json|jpg))$/.test(path)
   const directoryPage=path===''||path==='index.html'
   const dynamic=directoryPage||path==='exercise.html'||path==='library.json'
-  if(!dynamic&&!content&&!/^(directory|app)\.(js|css)$|^(mark\.svg|type\.woff2|condensed\.woff2|manifest\.webmanifest|presslab-\d+\.png)$/.test(path))return
+  if(!dynamic&&!content&&!/^(directory|app)\.(js|css)$|^(plate\.webp|mark\.svg|type\.woff2|condensed\.woff2|manifest\.webmanifest|presslab-\d+\.png)$/.test(path))return
   const key=dynamic?base+(directoryPage?'':path):req.url
   let save=Promise.resolve()
   const task=(async()=>{

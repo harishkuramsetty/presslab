@@ -3,26 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#151617">
+<meta name="theme-color" content="#15171b">
 <meta name="robots" content="noindex,nofollow">
 <title>Exercise library · PressLab</title>
 <link rel="icon" href="./mark.svg">
-<link rel="stylesheet" href="./directory.css?v=acb534a99512">
-<script defer src="./directory.js?v=6ba87484f8a4"></script>
+<link rel="stylesheet" href="./directory.css?v=a95ef9d1d95c">
+<script defer src="./directory.js?v=e1b8438d0841"></script>
 <link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./presslab-180.png"><meta name="apple-mobile-web-app-title" content="PressLab"><meta name="mobile-web-app-capable" content="yes"></head>
 <body>
 <header><div><img src="./mark.svg" alt="" width="34" height="34"><strong>PRESSLAB</strong>
 <button id="refresh" aria-label="Check for updates" title="Check for updates"><span id="message" role="status"></span>
-<svg viewBox="0 0 24 24"><path d="M21 11a9 9 0 0 0-16-5L3 9m0-6v6h6m-6 4a9 9 0 0 0 16 5l2-3m0 6v-6h-6"/></svg></button></div></header>
+<svg viewBox="0 0 24 24"><path d="M21 11a9 9 0 0 0-16-5L3 9m0-6v6h6m-6 4a9 9 0 0 0 16 5l2-3m0 6v-6h-6"/></svg></button><button id="saved" aria-label="Saved exercises" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-5Z"/></svg> Saved</button></div></header>
 <main>
-<div class="heading"><h1>Exercise library</h1>
-<button id="saved" aria-label="Saved exercises" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-5Z"/></svg> Saved</button></div>
+<div class="hero"><div class="ridges"></div><img src="./plate.webp" alt=""><h1>Exercise <span>library</span></h1></div>
 <div class="tools">
 <label><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
 <input type="search" id="q" placeholder="Search exercises or equipment" aria-label="Search exercises"></label>
 <div id="groups" role="group" aria-label="Exercise group"></div>
 </div>
-<div class="results"><b id="count" aria-live="polite">Loading list…</b><label><select id="area" aria-label="Filter by category"><option>All categories</option></select>
+<div class="results"><b id="count" aria-live="polite"></b><label><svg class="adjust" viewBox="0 0 24 24"><path d="M3 6h4m4 0h10M3 18h10m4 0h4"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="18" r="2"/></svg><select id="area" aria-label="Filter by category"><option>All categories</option></select>
 <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></label></div>
 <div id="list"></div>
 <button id="clear" hidden>Clear filters</button>
