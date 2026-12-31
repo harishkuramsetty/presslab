@@ -1,0 +1,2 @@
+# Building PressLab Pages
+From this directory run `npm ci`. Copy the current website fonts, mark, license files and .nojekyll to a local public/ directory here. The training client is built from the Expo project's training/ sources. Run `npm ci && npm run build` there and copy train.html into library/ here, or use the already built train.html in the website root. Run `node library/build.mjs --pages` here. Copy the generated UI files in .presslab/web-ui/ to the website root. Keep the media, models, catalog and publisher files intact.

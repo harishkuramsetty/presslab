@@ -1,8 +1,8 @@
 // Scope all storage to this GitHub Pages project. Never prefetch an exercise or the 3D viewer.
-const shell='presslab-ui-b3c4406da0eb9bde'
+const shell='presslab-ui-bc7a50a1351fbddc'
 const assets='presslab-visited-v1'
 const base=self.registration.scope
-const directory=["./","./plate.webp","./mark.svg","./condensed.woff2","./directory.css?v=a95ef9d1d95c","./directory.js?v=e1b8438d0841"]
+const directory=["./","./train.html","./plate.webp","./mark.svg","./condensed.woff2","./directory.css?v=f761a264d280","./directory.js?v=350adb737e1e"]
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
     const cache=await caches.open(shell)
@@ -34,7 +34,7 @@ self.addEventListener('fetch', event=>{
   if(path==='latest.json')return
   const content=/^(models\/[0-9a-f]{24}\.bin|media\/[a-z0-9-]+\/[a-z0-9.-]+\.(json|jpg))$/.test(path)
   const directoryPage=path===''||path==='index.html'
-  const dynamic=directoryPage||path==='exercise.html'||path==='library.json'
+  const dynamic=directoryPage||path==='train.html'||path==='exercise.html'||path==='library.json'
   if(!dynamic&&!content&&!/^(directory|app)\.(js|css)$|^(plate\.webp|mark\.svg|type\.woff2|condensed\.woff2|manifest\.webmanifest|presslab-\d+\.png)$/.test(path))return
   const key=dynamic?base+(directoryPage?'':path):req.url
   let save=Promise.resolve()
@@ -53,6 +53,13 @@ self.addEventListener('fetch', event=>{
         save=store(cache,key,result.clone(),content?78:0)
       return result
     }catch(error){
+      if(path==='exercise.html'||content||/^(app\.(js|css)|type\.woff2)$/.test(path)){
+        for(const name of await caches.keys()){
+          if(!name.startsWith('presslab-pinned-'))continue
+          const pinned=await (await caches.open(name)).match(key)
+          if(pinned)return pinned
+        }
+      }
       const hit=cache && await cache.match(key)
       if(hit)return hit
       if(req.mode==='navigate')return new Response('<meta name="viewport" content="width=device-width"><main style="font:17px system-ui;padding:24px"><h2>PressLab</h2><p>Connect to the internet to open this exercise.</p><a href="./">Back to the library</a></main>',{headers:{'Content-Type':'text/html'}})

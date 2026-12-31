@@ -88,7 +88,7 @@ def export(out,source=SOURCE,ui=None,previous=None):
                 (pics/name).write_bytes(img)
         ex['revision']=digest(encode(ex)+stamp.digest())
         (pics/'detail.json').write_bytes(encode(ex))
-    directory=[{k:ex[k] for k in ('id','name','group','bodyPart','level','equipment','revision')} for ex in items]
+    directory=[{k:ex[k] for k in ('id','name','group','bodyPart','level','equipment','revision','plan')} for ex in items]
     version=digest(encode(directory))
     existing=previous/'latest.json' if previous else None
     stamp={'version':version,'updated':int(time.time())}
