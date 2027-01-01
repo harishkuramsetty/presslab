@@ -1,5 +1,5 @@
 // Scope all storage to this GitHub Pages project. Never prefetch an exercise or the 3D viewer.
-const shell='presslab-ui-ec768a5c3f3685ad'
+const shell='presslab-ui-6dc51589cdd80ff5'
 const assets='presslab-visited-v1'
 const base=self.registration.scope
 const directory=["./","./library.json","./train.html","./plate.webp","./mark.svg","./condensed.woff2","./directory.css?v=f761a264d280","./directory.js?v=679f0cbe47e9"]
