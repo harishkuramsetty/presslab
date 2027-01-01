@@ -1,8 +1,8 @@
 // Scope all storage to this GitHub Pages project. Never prefetch an exercise or the 3D viewer.
-const shell='presslab-ui-279c70e65148173a'
+const shell='presslab-ui-182ef35b651d5b98'
 const assets='presslab-visited-v1'
 const base=self.registration.scope
-const directory=["./","./library.json","./train.html","./plate.webp","./mark.svg","./condensed.woff2","./directory.css?v=f761a264d280","./directory.js?v=b1f0c05b3591"]
+const directory=["./","./library.json","./train.html","./plate.webp","./mark.svg","./condensed.woff2","./directory.css?v=4bc31399e139","./directory.js?v=2266526de46a"]
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
     const cache=await caches.open(shell)
@@ -35,7 +35,9 @@ self.addEventListener('fetch', event=>{
   const content=/^(models\/[0-9a-f]{24}\.bin|media\/[a-z0-9-]+\/[a-z0-9.-]+\.(json|jpg))$/.test(path)
   const directoryPage=path===''||path==='index.html'
   const dynamic=directoryPage||path==='train.html'||path==='exercise.html'||path==='library.json'
-  if(!dynamic&&!content&&!/^(directory|app)\.(js|css)$|^(plate\.webp|mark\.svg|type\.woff2|condensed\.woff2|manifest\.webmanifest|presslab-\d+\.png)$/.test(path))return
+  // Small, versioned library stills are separate from full viewer media.
+  const preview=/^previews\/[a-z0-9-]+\.jpg$/.test(path)
+  if(!dynamic&&!content&&!preview&&!/^(directory|app)\.(js|css)$|^(plate\.webp|mark\.svg|type\.woff2|condensed\.woff2|manifest\.webmanifest|presslab-\d+\.png)$/.test(path))return
   const key=dynamic?base+(directoryPage?'':path):req.url
   let save=Promise.resolve()
   const task=(async()=>{
