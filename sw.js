@@ -1,8 +1,8 @@
 // Scope all storage to this GitHub Pages project. Never prefetch an exercise or the 3D viewer.
-const shell='presslab-ui-2efa72149c60ccac'
+const shell='presslab-ui-ec768a5c3f3685ad'
 const assets='presslab-visited-v1'
 const base=self.registration.scope
-const directory=["./","./library.json","./train.html","./plate.webp","./mark.svg","./condensed.woff2","./directory.css?v=f761a264d280","./directory.js?v=350adb737e1e"]
+const directory=["./","./library.json","./train.html","./plate.webp","./mark.svg","./condensed.woff2","./directory.css?v=f761a264d280","./directory.js?v=679f0cbe47e9"]
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
     const cache=await caches.open(shell)
@@ -69,3 +69,14 @@ self.addEventListener('fetch', event=>{
   event.respondWith(task)
   event.waitUntil(task.then(()=>save,()=>{}))
 })
+self.addEventListener('message',event=>{
+ if(event.data?.op==='trained')event.waitUntil(caches.open('presslab-reminders').then(c=>c.put(base+'trained',new Response(event.data.date))))
+})
+self.addEventListener('push',event=>{
+ event.waitUntil((async()=>{
+ const last=await (await caches.open('presslab-reminders')).match(base+'trained')
+ if(last&&await last.text()===event.data?.json().day)return
+ await self.registration.showNotification('PressLab',{body:'Your training plan is ready.',tag:'presslab-reminder',icon:base+'presslab-192.png'})
+ })())
+})
+self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(self.clients.openWindow(base+'train.html'))})

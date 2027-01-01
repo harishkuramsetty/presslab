@@ -1,3 +1,7 @@
+import spanish from './spanish.json'
+const es=spanish as Record<string,string[]>
+function spanishMode(){try{return new URLSearchParams(location.search).get('lang')==='ES'||JSON.parse(localStorage.getItem('presslab.training.v1')||'{}').settings?.lang==='ES'}catch{return false}}
+const translated=(x:any)=>spanishMode()&&es[x.id]?es[x.id][0]:x.name
 import {enableInstallation} from './pwa'
 import { createRoot } from 'react-dom/client'
 import { useEffect, useState, useRef } from 'react'
@@ -180,11 +184,13 @@ function Player({ ex, who, setWho, clip, pair, setPair }) {
   const [voice,speak]=useState(false)
   useEffect(()=>{
     if(!voice||!playing||phase!=='ready'||pair||document.hidden)return
-    const phrase=cue.title+'. '+(cue.note||clip.note)
+    const phrase=spanishMode()&&es[ex.id]?es[ex.id][1]:cue.title+'. '+(cue.note||clip.note)
     if(embedded)nativeSend('cue:'+phrase)
     else if(window.speechSynthesis){
       speechSynthesis.cancel()
-      speechSynthesis.speak(new SpeechSynthesisUtterance(phrase))
+      const utterance=new SpeechSynthesisUtterance(phrase)
+      if(spanishMode())utterance.lang='es-ES'
+      speechSynthesis.speak(utterance)
     }
   },[voice,cue,phase,playing,pair])
   useEffect(()=>()=>{if(!embedded)window.speechSynthesis?.cancel()},[])
@@ -192,7 +198,7 @@ function Player({ ex, who, setWho, clip, pair, setPair }) {
   return (
     <div className={'player' + (large ? ' expanded' : '') + (pair ? ' comparing' : '')}>
       <div className="toolbar">
-        {large && <strong className="wideTitle">{ex.name}</strong>}
+        {large && <strong className="wideTitle">{translated(ex)}</strong>}
         <div className="switch">
           {['man', 'woman'].map((w) => (
             <button key={w} aria-pressed={who === w} onClick={() => setWho(w)}>
@@ -245,7 +251,7 @@ function Player({ ex, who, setWho, clip, pair, setPair }) {
             <div className="fallback">
               {failed ? (
                 <>
-                  <img alt={ex.name} src={media(ex, '-thumb.jpg')} />
+                  <img alt={translated(ex)} src={media(ex, '-thumb.jpg')} />
                   <span>3D view unavailable</span>
                   <button className="outline" onClick={() => retry(attempt + 1)}>
                     Retry 3D
@@ -331,7 +337,7 @@ function Player({ ex, who, setWho, clip, pair, setPair }) {
           </div>
           <div className="cue">
             <span>Coach cue</span>
-            {cue.note || clip.note}
+            {spanishMode()&&es[ex.id]?es[ex.id][1]:cue.note || clip.note}
             {(!embedded&&!!window.speechSynthesis||embedded&&new URLSearchParams(pageSearch).has('speech'))&&<button className="speakCue" aria-pressed={voice} onClick={()=>{if(voice){if(embedded)nativeSend('stopCue');else window.speechSynthesis?.cancel()}speak(!voice)}}>{voice?'Voice on':'Voice off'}</button>}
           </div>
         </>
@@ -360,7 +366,8 @@ function Details({ ex, who, clip, choose, pair, setPair, tab, setTab }) {
       </nav>
       {tab === 'Setup' ? (
         <div className="guide">
-          <h2>Step by step</h2>
+          <h2>{spanishMode()?'Instrucciones':'Step by step'}</h2>
+          {spanishMode()&&es[ex.id]&&<p>{es[ex.id][1]}</p>}
           <ol>
             {ex.steps.map((s, i) => (
               <li key={i}>
@@ -494,7 +501,7 @@ function Content({ items, pending, status, onSync, detail=null }) {
         .trim()
         .split(/\s+/)
         .every((t) =>
-          [x.name, x.id, x.group, x.level, x.bodyPart, x.sanskrit, ...x.equipment, ...(x.muscles||[])]
+          [x.name, es[x.id]?.[0], x.id, x.group, x.level, x.bodyPart, x.sanskrit, ...x.equipment, ...(x.muscles||[])]
             .join(' ')
             .toLowerCase()
             .includes(t),
@@ -669,7 +676,7 @@ function Content({ items, pending, status, onSync, detail=null }) {
               >
                 {!__PAGES__&&<img src={media(x, '-thumb.jpg')} alt="" loading="lazy" />}
                 <div>
-                  <strong>{x.name}</strong>
+                  <strong>{translated(x)}</strong>
                   <small>
                     {x.group} · {groupName(x.bodyPart)}
                   </small>
@@ -703,7 +710,7 @@ function Content({ items, pending, status, onSync, detail=null }) {
                 <ChevronRight />
                 {groupName(ex.bodyPart)}
               </div>
-              <h1>{ex.name}</h1>
+              <h1>{translated(ex)}</h1>
               <div className="info">
                 <strong>{ex.level}</strong>
                 <span>{ex.equipment.join(' · ')}</span>
@@ -807,7 +814,7 @@ function Content({ items, pending, status, onSync, detail=null }) {
           {dialog === 'notes' ? (
             <>
               <h2>My notes</h2>
-              <p>{ex.name}</p>
+              <p>{translated(ex)}</p>
               <textarea
                 rows={7}
                 value={notes}
@@ -829,7 +836,7 @@ function Content({ items, pending, status, onSync, detail=null }) {
             <>
               <h2>Exercise files</h2>
               <p>
-                {ex.name} · Version {ex.version}
+                {translated(ex)} · Version {ex.version}
               </p>
               {__PAGES__?<PublicFiles ex={ex}/>:<>{['man', 'woman'].flatMap((w) =>
                 (ex.usdz ? ['glb', 'usdz'] : ['glb']).map((ext) => (

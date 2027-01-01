@@ -1,3 +1,6 @@
+import spanish from './spanish.json'
+const es=spanish as Record<string,string[]>
+const inSpanish=()=>{try{return JSON.parse(localStorage.getItem('presslab.training.v1')||'{}').settings?.lang==='ES'}catch{return false}}
 import {anatomy} from './anatomy'
 import {enableInstallation} from './pwa'
 import './directory.css'
@@ -57,14 +60,14 @@ function render(){
  area.value=category
  const terms=query.value.toLowerCase().trim().split(/\s+/)
  const results=filtered.filter(x=>(!category||x.bodyPart===category)&&(!savedOnly||saved.includes(x.id))&&
-   terms.every(t=>[x.name,x.group,x.bodyPart,x.id,x.level,...x.equipment].join(' ').toLowerCase().includes(t)))
+   terms.every(t=>[x.name,es[x.id]?.[0],x.group,x.bodyPart,x.id,x.level,...x.equipment].join(' ').toLowerCase().includes(t)))
  $('count').textContent=results.length+' exercise'+(results.length===1?'':'s')
  $('list').replaceChildren(...results.map(x=>{
    const row=document.createElement('div'),a=document.createElement('a'), text=document.createElement('div'), sub=document.createElement('small')
    a.href='./exercise.html#'+x.id
    row.className='card'
    sub.textContent=[x.group,x.bodyPart.replace(/^Yoga for /,''),x.level].filter(Boolean).join('  ·  ')
-   text.append(x.name,sub)
+   text.append(inSpanish()&&es[x.id]?es[x.id][0]:x.name,sub)
    a.append(muscle(x.bodyPart,x.group),text)
    const mark=document.createElement('button')
    mark.className='mark'
