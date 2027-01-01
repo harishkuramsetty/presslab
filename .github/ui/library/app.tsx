@@ -184,7 +184,7 @@ function Player({ ex, who, setWho, clip, pair, setPair }) {
   const [voice,speak]=useState(false)
   useEffect(()=>{
     if(!voice||!playing||phase!=='ready'||pair||document.hidden)return
-    const phrase=spanishMode()&&es[ex.id]?es[ex.id][1]:cue.title+'. '+(cue.note||clip.note)
+    const phrase=spanishMode()&&es[ex.id]?es[ex.id][cue===clip.phases[0]&&clip.phases.length>1?2:1]:cue.title+'. '+(cue.note||clip.note)
     if(embedded)nativeSend('cue:'+phrase)
     else if(window.speechSynthesis){
       speechSynthesis.cancel()
@@ -336,7 +336,7 @@ function Player({ ex, who, setWho, clip, pair, setPair }) {
             </button>
           </div>
           <div className="cue">
-            <span>Coach cue</span>
+            <span>{spanishMode()?'Indicaciones':'Coach cue'}</span>
             {spanishMode()&&es[ex.id]?es[ex.id][1]:cue.note || clip.note}
             {(!embedded&&!!window.speechSynthesis||embedded&&new URLSearchParams(pageSearch).has('speech'))&&<button className="speakCue" aria-pressed={voice} onClick={()=>{if(voice){if(embedded)nativeSend('stopCue');else window.speechSynthesis?.cancel()}speak(!voice)}}>{voice?'Voice on':'Voice off'}</button>}
           </div>
@@ -360,14 +360,17 @@ function Details({ ex, who, clip, choose, pair, setPair, tab, setTab }) {
       <nav>
         {['Setup', 'Form checks', 'Variations'].map((t) => (
           <button key={t} aria-pressed={t === tab} onClick={() => switchTab(t)}>
-            {t}
+            {spanishMode()?({'Setup':'Preparación','Form checks':'Técnica','Variations':'Variaciones'}[t]||t):t}
           </button>
         ))}
       </nav>
       {tab === 'Setup' ? (
         <div className="guide">
           <h2>{spanishMode()?'Instrucciones':'Step by step'}</h2>
-          {spanishMode()&&es[ex.id]&&<p>{es[ex.id][1]}</p>}
+          {spanishMode()&&es[ex.id]&&<>
+            <ol lang="es"><li><b>1</b><span>{es[ex.id][2]}</span></li><li><b>2</b><span>{es[ex.id][1]}</span></li></ol>
+            <h3>Guía completa en inglés</h3>
+          </>}
           <ol>
             {ex.steps.map((s, i) => (
               <li key={i}>
@@ -395,7 +398,7 @@ function Details({ ex, who, clip, choose, pair, setPair, tab, setTab }) {
             </details>
           )}
           <details>
-            <summary>Safety &amp; modifications</summary>
+            <summary>{spanishMode()?'Seguridad y adaptaciones (inglés)':'Safety & modifications'}</summary>
             <p>{ex.safety}</p>
             <p>{ex.easier}</p>
             <p>{ex.soreJoints}</p>

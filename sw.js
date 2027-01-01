@@ -1,8 +1,8 @@
 // Scope all storage to this GitHub Pages project. Never prefetch an exercise or the 3D viewer.
-const shell='presslab-ui-6dc51589cdd80ff5'
+const shell='presslab-ui-279c70e65148173a'
 const assets='presslab-visited-v1'
 const base=self.registration.scope
-const directory=["./","./library.json","./train.html","./plate.webp","./mark.svg","./condensed.woff2","./directory.css?v=f761a264d280","./directory.js?v=679f0cbe47e9"]
+const directory=["./","./library.json","./train.html","./plate.webp","./mark.svg","./condensed.woff2","./directory.css?v=f761a264d280","./directory.js?v=b1f0c05b3591"]
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
     const cache=await caches.open(shell)

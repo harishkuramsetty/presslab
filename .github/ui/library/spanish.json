@@ -1,638 +1,797 @@
 {
   "ab-wheel-rollout": [
     "Rueda abdominal",
-    "Extiende la rueda y vuelve con control."
+    "Extiende la rueda y vuelve con control.",
+    "Arrodíllate sobre una colchoneta con la rueda bajo los hombros."
   ],
   "arnold-press": [
     "Press Arnold",
-    "Gira las palmas mientras elevas las pesas."
+    "Gira las palmas mientras elevas las pesas.",
+    "Siéntate con el respaldo casi vertical y las palmas hacia ti."
   ],
   "assisted-pull-up": [
     "Dominada asistida",
-    "Eleva el pecho hacia la barra con ayuda."
+    "Eleva el pecho hacia la barra con ayuda.",
+    "Selecciona la asistencia antes de subir al apoyo de la máquina."
   ],
   "backpack-curl": [
     "Curl con mochila",
-    "Flexiona los codos sin balancear la mochila."
+    "Flexiona los codos sin balancear la mochila.",
+    "Cierra la mochila y sujeta el asa superior."
   ],
   "backpack-row": [
     "Remo con mochila",
-    "Acerca la mochila al abdomen."
+    "Acerca la mochila al abdomen.",
+    "Asegura el contenido de la mochila e inclina el torso desde las caderas."
   ],
   "band-biceps-curl": [
     "Curl con banda",
-    "Eleva las manos manteniendo los codos junto al cuerpo."
+    "Eleva las manos manteniendo los codos junto al cuerpo.",
+    "Pisa el centro de la banda y sujeta los extremos."
   ],
   "band-lateral-raise": [
     "Elevación lateral con banda",
-    "Abre los brazos hacia los lados."
+    "Abre los brazos hacia los lados.",
+    "Pisa el centro de la banda y deja los brazos a los lados."
   ],
   "band-triceps-extension": [
     "Extensión de tríceps con banda",
-    "Extiende los codos manteniendo los brazos estables."
+    "Extiende los codos manteniendo los brazos estables.",
+    "Pisa la banda y coloca las manos detrás de la cabeza."
   ],
   "band-pull-apart": [
     "Apertura con banda",
-    "Separa las manos a la altura del pecho."
+    "Separa las manos a la altura del pecho.",
+    "Sujeta la banda con los brazos extendidos frente al pecho."
   ],
   "band-shoulder-press": [
     "Press de hombros con banda",
-    "Empuja la banda hacia arriba."
+    "Empuja la banda hacia arriba.",
+    "Pisa la banda y coloca las manos junto a los hombros."
   ],
   "banded-lateral-walk": [
     "Caminata lateral con banda",
-    "Da pasos laterales cortos manteniendo la tensión."
+    "Da pasos laterales cortos manteniendo la tensión.",
+    "Coloca la banda alrededor de las piernas y flexiona un poco las rodillas."
   ],
   "barbell-back-squat": [
     "Sentadilla trasera con barra",
-    "Flexiona caderas y rodillas para bajar."
+    "Flexiona caderas y rodillas para bajar.",
+    "Apoya la barra en la parte alta de la espalda y coloca los pies firmes."
   ],
   "barbell-bench-press": [
     "Press de banca con barra",
-    "Baja la barra hacia el pecho y empuja."
+    "Baja la barra hacia el pecho y empuja.",
+    "Túmbate con los ojos bajo la barra y los pies en el suelo."
   ],
   "barbell-curl": [
     "Curl con barra",
-    "Acerca la barra hacia los hombros."
+    "Acerca la barra hacia los hombros.",
+    "Sujeta la barra a la anchura de los hombros, con las palmas hacia delante."
   ],
   "barbell-hip-thrust": [
     "Empuje de cadera con barra",
-    "Apoya la espalda en el banco y eleva la cadera."
+    "Apoya la espalda en el banco y eleva la cadera.",
+    "Apoya la parte alta de la espalda y centra la barra sobre las caderas."
   ],
   "bear-crawl": [
     "Gateo de oso",
-    "Avanza alternando mano y pie contrarios."
+    "Avanza alternando mano y pie contrarios.",
+    "Apoya manos y pies con las rodillas flexionadas cerca del suelo."
   ],
   "bear-hold": [
     "Oso estático",
-    "Eleva ligeramente las rodillas del suelo."
+    "Eleva ligeramente las rodillas del suelo.",
+    "Coloca las manos bajo los hombros y las rodillas bajo las caderas."
   ],
   "yoga-belly-breathing": [
     "Respiración abdominal",
-    "Túmbate y siente cómo se eleva el abdomen."
+    "Túmbate y siente cómo se eleva el abdomen.",
+    "Túmbate boca arriba con una mano sobre el abdomen."
   ],
   "bent-over-barbell-row": [
     "Remo inclinado con barra",
-    "Lleva la barra hacia el abdomen."
+    "Lleva la barra hacia el abdomen.",
+    "Sujeta la barra e inclina el torso desde las caderas."
   ],
   "bent-over-rear-delt-fly": [
     "Apertura posterior inclinada",
-    "Abre los brazos con el torso inclinado."
+    "Abre los brazos con el torso inclinado.",
+    "Inclina el torso y deja que las mancuernas cuelguen bajo el pecho."
   ],
   "bicycle-crunch": [
     "Abdominal bicicleta",
-    "Alterna el giro hacia la rodilla contraria."
+    "Alterna el giro hacia la rodilla contraria.",
+    "Túmbate boca arriba con las piernas elevadas y las manos detrás de la cabeza."
   ],
   "yoga-bird-dog": [
     "Perro de caza",
-    "En cuatro apoyos, extiende brazo y pierna opuestos."
+    "En cuatro apoyos, extiende brazo y pierna opuestos.",
+    "Coloca las manos bajo los hombros y las rodillas bajo las caderas."
   ],
   "bodyweight-squat": [
     "Sentadilla sin peso",
-    "Lleva las caderas atrás y flexiona las rodillas."
+    "Lleva las caderas atrás y flexiona las rodillas.",
+    "Separa los pies y reparte el peso entre ambos."
   ],
   "yoga-bridge": [
     "Puente",
-    "Apoya los pies, flexiona las rodillas y eleva la pelvis."
+    "Apoya los pies, flexiona las rodillas y eleva la pelvis.",
+    "Túmbate boca arriba, con las rodillas flexionadas y los pies paralelos."
   ],
   "bulgarian-split-squat": [
     "Sentadilla búlgara",
-    "Apoya el pie trasero en el banco y baja."
+    "Apoya el pie trasero en el banco y baja.",
+    "Colócate de espaldas al banco con un pie adelantado."
   ],
   "burpee": [
     "Burpee",
-    "Pasa de pie a plancha y vuelve a levantarte."
+    "Pasa de pie a plancha y vuelve a levantarte.",
+    "Empieza de pie con espacio para extender las piernas atrás."
   ],
   "butterfly-stretch": [
     "Estiramiento de mariposa",
-    "Siéntate con las plantas de los pies juntas."
+    "Siéntate con las plantas de los pies juntas.",
+    "Siéntate en la colchoneta y flexiona ambas rodillas."
   ],
   "cable-crossover": [
     "Cruce de poleas",
-    "Junta las manos delante del pecho."
+    "Junta las manos delante del pecho.",
+    "Sujeta un agarre en cada mano y adelanta un pie."
   ],
   "cable-crunch": [
     "Abdominal en polea",
-    "Acerca las costillas hacia la pelvis."
+    "Acerca las costillas hacia la pelvis.",
+    "Arrodíllate frente a la polea alta con la cuerda junto a la cabeza."
   ],
   "cable-curl": [
     "Curl en polea",
-    "Flexiona los codos y eleva el agarre."
+    "Flexiona los codos y eleva el agarre.",
+    "Conecta la barra recta a la polea baja."
   ],
   "cable-kickback": [
     "Patada de glúteo en polea",
-    "Lleva la pierna atrás sin girar la pelvis."
+    "Lleva la pierna atrás sin girar la pelvis.",
+    "Coloca la correa alrededor del tobillo y sujétate al soporte."
   ],
   "cable-lateral-raise": [
     "Elevación lateral en polea",
-    "Eleva el brazo hacia el lado."
+    "Eleva el brazo hacia el lado.",
+    "Colócate de lado junto a la polea baja y toma el agarre."
   ],
   "cable-rear-delt-fly": [
     "Apertura posterior en polea",
-    "Abre los brazos siguiendo la línea de los hombros."
+    "Abre los brazos siguiendo la línea de los hombros.",
+    "Ajusta las dos poleas por encima de la cabeza con la misma carga."
   ],
   "yoga-cat-cow": [
     "Gato y vaca",
-    "En cuatro apoyos, alterna la curva de la espalda."
+    "En cuatro apoyos, alterna la curva de la espalda.",
+    "Empieza en cuatro apoyos y deja la columna en posición neutra."
   ],
   "cat-cow-stretch": [
     "Estiramiento de gato y vaca",
-    "Redondea la espalda y vuelve suavemente."
+    "Redondea la espalda y vuelve suavemente.",
+    "Apoya las manos y las rodillas en el suelo."
   ],
   "chair-squat": [
     "Sentadilla a silla",
-    "Baja hacia la silla y vuelve a ponerte de pie."
+    "Baja hacia la silla y vuelve a ponerte de pie.",
+    "Colócate delante de una silla firme, mirando en dirección opuesta."
   ],
   "chest-dip": [
     "Fondos para pecho",
-    "Flexiona los codos con el torso algo inclinado."
+    "Flexiona los codos con el torso algo inclinado.",
+    "Colócate entre las barras paralelas y sujeta una con cada mano."
   ],
   "chest-supported-dumbbell-row": [
     "Remo con pecho apoyado",
-    "Lleva los codos atrás contra el banco."
+    "Lleva los codos atrás contra el banco.",
+    "Apoya el pecho en un banco inclinado con una mancuerna a cada lado."
   ],
   "yoga-childs-pose": [
     "Postura del niño",
-    "Lleva la cadera hacia los talones y apoya el torso."
+    "Lleva la cadera hacia los talones y apoya el torso.",
+    "Desde cuatro apoyos, separa las rodillas para dejar espacio al torso."
   ],
   "childs-pose": [
     "Postura del niño",
-    "Lleva las caderas atrás y alarga los brazos."
+    "Lleva las caderas atrás y alarga los brazos.",
+    "Empieza de rodillas en una colchoneta."
   ],
   "chin-up": [
     "Dominada supina",
-    "Con palmas hacia ti, eleva el pecho."
+    "Con palmas hacia ti, eleva el pecho.",
+    "Sujeta la barra con las palmas hacia ti y las manos cerca de la anchura de los hombros."
   ],
   "clamshell": [
     "Almeja",
-    "De lado, separa las rodillas manteniendo los pies juntos."
+    "De lado, separa las rodillas manteniendo los pies juntos.",
+    "Ponte la banda por encima de las rodillas y túmbate de lado con las piernas flexionadas."
   ],
   "close-grip-bench-press": [
     "Press de banca cerrado",
-    "Empuja la barra con los codos cerca del cuerpo."
+    "Empuja la barra con los codos cerca del cuerpo.",
+    "Túmbate en el banco con los ojos debajo de la barra y los pies apoyados."
   ],
   "cobra-stretch": [
     "Estiramiento de cobra",
-    "Eleva el pecho desde el suelo."
+    "Eleva el pecho desde el suelo.",
+    "Túmbate boca abajo con las manos a los lados del pecho."
   ],
   "concentration-curl": [
     "Curl concentrado",
-    "Apoya el brazo en el muslo y flexiona el codo."
+    "Apoya el brazo en el muslo y flexiona el codo.",
+    "Siéntate en el borde del banco con los pies separados."
   ],
   "yoga-corpse-pose": [
     "Postura del cadáver",
-    "Túmbate boca arriba y suelta la tensión."
+    "Túmbate boca arriba y suelta la tensión.",
+    "Túmbate boca arriba con brazos y piernas en una posición cómoda."
   ],
   "crunch": [
     "Abdominal corto",
-    "Eleva los hombros al acercar las costillas a la pelvis."
+    "Eleva los hombros al acercar las costillas a la pelvis.",
+    "Túmbate boca arriba con los pies apoyados y las rodillas flexionadas."
   ],
   "curtsy-lunge": [
     "Zancada cruzada",
-    "Da un paso atrás cruzando una pierna."
+    "Da un paso atrás cruzando una pierna.",
+    "Empieza de pie con los pies separados a la anchura de las caderas."
   ],
   "dead-bug": [
     "Bicho muerto",
-    "Extiende brazo y pierna opuestos boca arriba."
+    "Extiende brazo y pierna opuestos boca arriba.",
+    "Boca arriba, eleva los brazos y flexiona las caderas y las rodillas."
   ],
   "decline-barbell-bench-press": [
     "Press de banca declinado",
-    "Baja la barra hacia el pecho en el banco declinado."
+    "Baja la barra hacia el pecho en el banco declinado.",
+    "Asegura las piernas en el banco declinado antes de tomar la barra."
   ],
   "decline-push-up": [
     "Flexión declinada",
-    "Con los pies elevados, baja el pecho."
+    "Con los pies elevados, baja el pecho.",
+    "Apoya las manos en el suelo y los pies sobre un soporte estable."
   ],
   "donkey-kick": [
     "Patada de burro",
-    "En cuatro apoyos, eleva un talón."
+    "En cuatro apoyos, eleva un talón.",
+    "Empieza en cuatro apoyos con ambas rodillas dobladas."
   ],
   "doorway-chest-stretch": [
     "Estiramiento de pecho en puerta",
-    "Apoya el antebrazo en el marco y gira el torso."
+    "Apoya el antebrazo en el marco y gira el torso.",
+    "Colócate en una puerta y flexiona el codo junto al marco."
   ],
   "downward-dog": [
     "Perro boca abajo",
-    "Empuja el suelo y eleva las caderas."
+    "Empuja el suelo y eleva las caderas.",
+    "Desde cuatro apoyos, apoya los dedos de los pies."
   ],
   "dumbbell-bench-press": [
     "Press de banca con mancuernas",
-    "Empuja las pesas sobre el pecho."
+    "Empuja las pesas sobre el pecho.",
+    "Siéntate en el banco con una mancuerna sobre cada muslo antes de tumbarte."
   ],
   "dumbbell-biceps-curl": [
     "Curl de bíceps con mancuernas",
-    "Eleva las pesas doblando los codos."
+    "Eleva las pesas doblando los codos.",
+    "Ponte de pie con una mancuerna a cada lado."
   ],
   "dumbbell-fly": [
     "Apertura con mancuernas",
-    "Abre los brazos con los codos algo flexionados."
+    "Abre los brazos con los codos algo flexionados.",
+    "Túmbate en el banco y coloca las mancuernas sobre el pecho."
   ],
   "dumbbell-front-raise": [
     "Elevación frontal con mancuernas",
-    "Eleva las pesas al frente y bájalas lentamente."
+    "Eleva las pesas al frente y bájalas lentamente.",
+    "De pie, sujeta las mancuernas delante de los muslos."
   ],
   "dumbbell-hip-thrust": [
     "Empuje de cadera con mancuerna",
-    "Eleva la pelvis con la espalda apoyada."
+    "Eleva la pelvis con la espalda apoyada.",
+    "Apoya la parte alta de la espalda en el banco y centra la mancuerna sobre las caderas."
   ],
   "dumbbell-lateral-raise": [
     "Elevación lateral con mancuernas",
-    "Separa los brazos hacia los lados."
+    "Separa los brazos hacia los lados.",
+    "De pie, sostén una mancuerna a cada lado con los codos ligeramente flexionados."
   ],
   "dumbbell-pullover": [
     "Pullover con mancuerna",
-    "Lleva la pesa detrás de la cabeza en arco."
+    "Lleva la pesa detrás de la cabeza en arco.",
+    "Túmbate en el banco y sujeta una mancuerna con ambas manos."
   ],
   "dumbbell-thruster": [
     "Sentadilla con press",
-    "Sube de la sentadilla y empuja las pesas hacia arriba."
+    "Sube de la sentadilla y empuja las pesas hacia arriba.",
+    "Sujeta las mancuernas junto a los hombros y baja en sentadilla."
   ],
   "yoga-locust": [
     "Postura de la langosta",
-    "Boca abajo, eleva suavemente el pecho."
+    "Boca abajo, eleva suavemente el pecho.",
+    "Túmbate boca abajo con los brazos a los lados."
   ],
   "yoga-easy-seat": [
     "Postura fácil",
-    "Siéntate con las piernas cruzadas y alarga la espalda."
+    "Siéntate con las piernas cruzadas y alarga la espalda.",
+    "Siéntate sobre la colchoneta o un apoyo cómodo."
   ],
   "face-pull": [
     "Tirón hacia la cara",
-    "Acerca la cuerda al rostro separando las manos."
+    "Acerca la cuerda al rostro separando las manos.",
+    "Fija una cuerda a la polea por encima de la cabeza."
   ],
   "farmers-carry": [
     "Paseo del granjero",
-    "Camina con una pesa a cada lado."
+    "Camina con una pesa a cada lado.",
+    "Colócate entre dos mancuernas en una zona despejada."
   ],
   "fire-hydrant": [
     "Abducción en cuadrupedia",
-    "Abre una rodilla hacia el lado."
+    "Abre una rodilla hacia el lado.",
+    "Apoya las manos bajo los hombros y las rodillas bajo las caderas."
   ],
   "flutter-kicks": [
     "Patadas alternas",
-    "Alterna pequeños movimientos de piernas."
+    "Alterna pequeños movimientos de piernas.",
+    "Túmbate boca arriba con las piernas extendidas."
   ],
   "frog-pump": [
     "Puente de rana",
-    "Junta las plantas de los pies y eleva la pelvis."
+    "Junta las plantas de los pies y eleva la pelvis.",
+    "Boca arriba, flexiona las rodillas y abre las piernas."
   ],
   "front-squat": [
     "Sentadilla frontal",
-    "Sostén la barra delante de los hombros y baja."
+    "Sostén la barra delante de los hombros y baja.",
+    "Apoya la barra delante de los hombros con los codos elevados."
   ],
   "glute-bridge": [
     "Puente de glúteos",
-    "Apoya los pies y eleva las caderas."
+    "Apoya los pies y eleva las caderas.",
+    "Túmbate boca arriba con las rodillas dobladas y los pies apoyados."
   ],
   "glute-bridge-march": [
     "Marcha en puente",
-    "Con las caderas elevadas, alterna el apoyo de los pies."
+    "Con las caderas elevadas, alterna el apoyo de los pies.",
+    "Eleva las caderas desde el suelo con ambos pies apoyados."
   ],
   "goblet-squat": [
     "Sentadilla de copa",
-    "Sujeta la pesa frente al pecho y baja."
+    "Sujeta la pesa frente al pecho y baja.",
+    "Sujeta una pesa cerca del pecho con ambas manos."
   ],
   "hack-squat": [
     "Sentadilla hack",
-    "Flexiona las rodillas con la espalda apoyada."
+    "Flexiona las rodillas con la espalda apoyada.",
+    "Ajusta la máquina y apoya la espalda contra el respaldo."
   ],
   "hammer-curl": [
     "Curl martillo",
-    "Flexiona los codos con las palmas enfrentadas."
+    "Flexiona los codos con las palmas enfrentadas.",
+    "De pie, coloca las mancuernas a los lados con los pulgares al frente."
   ],
   "hanging-leg-raise": [
     "Elevación de piernas colgado",
-    "Eleva ambas piernas sin balancearte."
+    "Eleva ambas piernas sin balancearte.",
+    "Cuélgate de la barra con los brazos extendidos y el cuerpo quieto."
   ],
   "heel-taps": [
     "Toques de talón",
-    "Alterna el alcance hacia cada talón."
+    "Alterna el alcance hacia cada talón.",
+    "Túmbate boca arriba con los pies cerca de las caderas."
   ],
   "high-knees": [
     "Rodillas altas",
-    "Eleva las rodillas alternativamente."
+    "Eleva las rodillas alternativamente.",
+    "Ponte de pie con los pies separados a la anchura de las caderas."
   ],
   "hip-abduction-machine": [
     "Abducción en máquina",
-    "Separa las rodillas contra la resistencia."
+    "Separa las rodillas contra la resistencia.",
+    "Siéntate con la cara externa de las piernas contra las almohadillas."
   ],
   "hollow-hold": [
     "Posición hueca",
-    "Eleva hombros y piernas manteniendo el abdomen firme."
+    "Eleva hombros y piernas manteniendo el abdomen firme.",
+    "Túmbate boca arriba con los brazos y las piernas extendidos."
   ],
   "inchworm": [
     "Caminata de manos",
-    "Avanza con las manos hasta la plancha."
+    "Avanza con las manos hasta la plancha.",
+    "Desde la posición de pie, inclínate hasta apoyar las manos."
   ],
   "incline-barbell-bench-press": [
     "Press inclinado con barra",
-    "Empuja la barra sobre el pecho en el banco inclinado."
+    "Empuja la barra sobre el pecho en el banco inclinado.",
+    "Ajusta el banco inclinado y sitúa los ojos bajo la barra."
   ],
   "incline-dumbbell-curl": [
     "Curl inclinado con mancuernas",
-    "Flexiona los codos con la espalda apoyada."
+    "Flexiona los codos con la espalda apoyada.",
+    "Apoya la espalda en el banco inclinado con las pesas a los lados."
   ],
   "incline-dumbbell-fly": [
     "Apertura inclinada",
-    "Abre los brazos sobre el banco inclinado."
+    "Abre los brazos sobre el banco inclinado.",
+    "Túmbate en el banco inclinado con las pesas sobre el pecho."
   ],
   "incline-dumbbell-press": [
     "Press inclinado con mancuernas",
-    "Empuja las pesas desde el banco inclinado."
+    "Empuja las pesas desde el banco inclinado.",
+    "Apoya la espalda en el banco inclinado y coloca las pesas junto al pecho."
   ],
   "incline-push-up": [
     "Flexión inclinada",
-    "Con las manos elevadas, acerca el pecho al apoyo."
+    "Con las manos elevadas, acerca el pecho al apoyo.",
+    "Apoya las manos sobre una superficie firme y elevada."
   ],
   "jump-squat": [
     "Sentadilla con salto",
-    "Salta al subir y aterriza con suavidad."
+    "Salta al subir y aterriza con suavidad.",
+    "Empieza de pie y baja en sentadilla."
   ],
   "jumping-jack": [
     "Saltos de tijera",
-    "Abre piernas y brazos al saltar."
+    "Abre piernas y brazos al saltar.",
+    "Junta los pies y deja los brazos a los lados."
   ],
   "kettlebell-swing": [
     "Balanceo con pesa rusa",
-    "Impulsa la pesa extendiendo las caderas."
+    "Impulsa la pesa extendiendo las caderas.",
+    "Coloca la pesa rusa en el suelo delante de ti y flexiona las caderas."
   ],
   "knee-push-up": [
     "Flexión de rodillas",
-    "Apoya las rodillas y baja el pecho."
+    "Apoya las rodillas y baja el pecho.",
+    "Coloca las manos bajo los hombros con las rodillas sobre la colchoneta."
   ],
   "yoga-knees-to-chest": [
     "Rodillas al pecho",
-    "Boca arriba, acerca las rodillas al pecho."
+    "Boca arriba, acerca las rodillas al pecho.",
+    "Túmbate boca arriba y flexiona las rodillas."
   ],
   "yoga-knees-together-twist": [
     "Torsión con rodillas juntas",
-    "Con la espalda apoyada, deja caer las rodillas a un lado."
+    "Con la espalda apoyada, deja caer las rodillas a un lado.",
+    "Boca arriba, junta las rodillas dobladas y abre los brazos."
   ],
   "lat-pulldown": [
     "Jalón al pecho",
-    "Lleva la barra hacia la parte alta del pecho."
+    "Lleva la barra hacia la parte alta del pecho.",
+    "Siéntate y ajusta el apoyo de los muslos antes de tirar."
   ],
   "leg-extension": [
     "Extensión de piernas",
-    "Extiende las rodillas contra el rodillo."
+    "Extiende las rodillas contra el rodillo.",
+    "Ajusta el asiento y sitúa el rodillo delante de los tobillos."
   ],
   "leg-press": [
     "Prensa de piernas",
-    "Empuja la plataforma con ambos pies."
+    "Empuja la plataforma con ambos pies.",
+    "Apoya la espalda y coloca ambos pies en la plataforma."
   ],
   "yoga-legs-up-the-wall": [
     "Piernas en la pared",
-    "Apoya la espalda y eleva las piernas contra la pared."
+    "Apoya la espalda y eleva las piernas contra la pared.",
+    "Siéntate de lado cerca de la pared y gira para apoyar la espalda."
   ],
   "yoga-cobra": [
     "Postura de la cobra",
-    "Desde el suelo, eleva el pecho con suavidad."
+    "Desde el suelo, eleva el pecho con suavidad.",
+    "Túmbate boca abajo con las manos a la altura de las costillas."
   ],
   "low-to-high-cable-fly": [
     "Apertura de polea baja",
-    "Acerca las manos hacia arriba y al centro."
+    "Acerca las manos hacia arriba y al centro.",
+    "Sujeta las dos poleas bajas con las manos abiertas a los lados."
   ],
   "lying-leg-curl": [
     "Curl femoral tumbado",
-    "Flexiona las rodillas y lleva los talones hacia la cadera."
+    "Flexiona las rodillas y lleva los talones hacia la cadera.",
+    "Túmbate boca abajo en la máquina con el rodillo detrás de los tobillos."
   ],
   "lying-leg-raise": [
     "Elevación de piernas tumbado",
-    "Eleva ambas piernas desde el suelo."
+    "Eleva ambas piernas desde el suelo.",
+    "Túmbate boca arriba con los brazos apoyados en el suelo."
   ],
   "machine-chest-press": [
     "Press de pecho en máquina",
-    "Empuja las asas hacia delante."
+    "Empuja las asas hacia delante.",
+    "Regula el asiento para que las asas queden a la altura del pecho."
   ],
   "machine-shoulder-press": [
     "Press de hombros en máquina",
-    "Empuja las asas hacia arriba."
+    "Empuja las asas hacia arriba.",
+    "Ajusta el asiento para que las asas queden junto a los hombros."
   ],
   "mountain-climber": [
     "Escalador",
-    "Lleva cada rodilla hacia el pecho desde plancha."
+    "Lleva cada rodilla hacia el pecho desde plancha.",
+    "Empieza en plancha alta con las manos bajo los hombros."
   ],
   "one-arm-dumbbell-row": [
     "Remo a una mano",
-    "Acerca la mancuerna a la cadera."
+    "Acerca la mancuerna a la cadera.",
+    "Apoya una mano en el banco y sujeta la mancuerna con la otra."
   ],
   "overhead-dumbbell-triceps-extension": [
     "Extensión de tríceps sobre la cabeza",
-    "Extiende los codos con la pesa sobre la cabeza."
+    "Extiende los codos con la pesa sobre la cabeza.",
+    "Sujeta una mancuerna sobre la cabeza con ambas manos."
   ],
   "pallof-press": [
     "Press Pallof",
-    "Extiende los brazos sin girar el torso."
+    "Extiende los brazos sin girar el torso.",
+    "Colócate de lado junto a la polea a la altura del pecho."
   ],
   "pec-deck-fly": [
     "Apertura en máquina",
-    "Acerca los brazos delante del pecho."
+    "Acerca los brazos delante del pecho.",
+    "Ajusta el asiento para que los agarres queden al nivel del pecho."
   ],
   "yoga-pelvic-tilt": [
     "Basculación pélvica",
-    "Boca arriba, mueve la pelvis suavemente."
+    "Boca arriba, mueve la pelvis suavemente.",
+    "Túmbate boca arriba con las rodillas dobladas."
   ],
   "plank": [
     "Plancha",
-    "Apoya los antebrazos y mantén el cuerpo alineado."
+    "Apoya los antebrazos y mantén el cuerpo alineado.",
+    "Túmbate boca abajo y coloca los codos bajo los hombros."
   ],
   "plank-shoulder-tap": [
     "Plancha con toque de hombros",
-    "Toca el hombro contrario alternando las manos."
+    "Toca el hombro contrario alternando las manos.",
+    "Empieza en plancha alta con las manos bajo los hombros."
   ],
   "preacher-curl": [
     "Curl predicador",
-    "Flexiona los codos con los brazos apoyados."
+    "Flexiona los codos con los brazos apoyados.",
+    "Ajusta el asiento de manera que el apoyo quede debajo de las axilas."
   ],
   "prone-y-raise": [
     "Elevación en Y boca abajo",
-    "Eleva los brazos formando una Y."
+    "Eleva los brazos formando una Y.",
+    "Túmbate boca abajo con los brazos abiertos en diagonal."
   ],
   "pull-up": [
     "Dominada",
-    "Acerca el pecho a la barra."
+    "Acerca el pecho a la barra.",
+    "Sujeta la barra con las manos algo más separadas que los hombros."
   ],
   "push-press": [
     "Press con impulso",
-    "Flexiona ligeramente las rodillas e impulsa la barra."
+    "Flexiona ligeramente las rodillas e impulsa la barra.",
+    "Coloca la barra sobre la parte delantera de los hombros."
   ],
   "push-up": [
     "Flexión de brazos",
-    "Baja el pecho y empuja el suelo."
+    "Baja el pecho y empuja el suelo.",
+    "Apoya las manos y las puntas de los pies con el cuerpo alineado."
   ],
   "yoga-reclined-butterfly": [
     "Mariposa reclinada",
-    "Boca arriba, junta las plantas de los pies."
+    "Boca arriba, junta las plantas de los pies.",
+    "Prepara un apoyo para cada pierna y túmbate boca arriba."
   ],
   "yoga-figure-four": [
     "Figura cuatro",
-    "Cruza un tobillo sobre el muslo opuesto."
+    "Cruza un tobillo sobre el muslo opuesto.",
+    "Túmbate boca arriba con las rodillas flexionadas."
   ],
   "yoga-reclined-leg-stretch": [
     "Estiramiento reclinado de pierna",
-    "Túmbate y eleva una pierna."
+    "Túmbate y eleva una pierna.",
+    "Boca arriba, deja la pelvis apoyada sobre la colchoneta."
   ],
   "reverse-crunch": [
     "Abdominal inverso",
-    "Acerca las rodillas al torso elevando la pelvis."
+    "Acerca las rodillas al torso elevando la pelvis.",
+    "Túmbate boca arriba con los brazos a los lados."
   ],
   "reverse-pec-deck": [
     "Apertura inversa en máquina",
-    "Separa las asas llevando los brazos atrás."
+    "Separa las asas llevando los brazos atrás.",
+    "Colócate de cara al respaldo con las asas delante del pecho."
   ],
   "reverse-snow-angel": [
     "Ángel invertido",
-    "Boca abajo, mueve los brazos en arco."
+    "Boca abajo, mueve los brazos en arco.",
+    "Túmbate boca abajo con espacio para mover los brazos."
   ],
   "romanian-deadlift": [
     "Peso muerto rumano",
-    "Desplaza las caderas atrás con las pesas cerca del cuerpo."
+    "Desplaza las caderas atrás con las pesas cerca del cuerpo.",
+    "De pie, sujeta el peso delante de los muslos."
   ],
   "rope-pushdown": [
     "Extensión de tríceps con cuerda",
-    "Empuja la cuerda hacia abajo y separa los extremos."
+    "Empuja la cuerda hacia abajo y separa los extremos.",
+    "Coloca una cuerda en la polea alta y sujeta sus extremos."
   ],
   "russian-twist": [
     "Giro ruso",
-    "Gira el torso alternando los lados."
+    "Gira el torso alternando los lados.",
+    "Siéntate con las rodillas flexionadas y el torso ligeramente inclinado."
   ],
   "seated-band-row": [
     "Remo sentado con banda",
-    "Tira de la banda hacia el abdomen."
+    "Tira de la banda hacia el abdomen.",
+    "Siéntate con las piernas al frente y coloca la banda alrededor de los pies."
   ],
   "seated-cable-row": [
     "Remo sentado en polea",
-    "Lleva el agarre hacia el abdomen."
+    "Lleva el agarre hacia el abdomen.",
+    "Siéntate y apoya los pies sobre las plataformas."
   ],
   "seated-dumbbell-shoulder-press": [
     "Press de hombros sentado",
-    "Eleva las mancuernas desde los hombros."
+    "Eleva las mancuernas desde los hombros.",
+    "Apoya la espalda en el respaldo casi vertical."
   ],
   "seated-forward-fold": [
     "Flexión sentada hacia delante",
-    "Inclina el torso desde las caderas."
+    "Inclina el torso desde las caderas.",
+    "Siéntate en el suelo y extiende las piernas hacia delante."
   ],
   "side-plank": [
     "Plancha lateral",
-    "Apoya un antebrazo y eleva la cadera."
+    "Apoya un antebrazo y eleva la cadera.",
+    "Túmbate de lado y apoya el codo debajo del hombro."
   ],
   "side-lying-leg-raise": [
     "Elevación lateral de pierna",
-    "De lado, eleva la pierna superior."
+    "De lado, eleva la pierna superior.",
+    "Túmbate de lado con las caderas alineadas."
   ],
   "single-leg-calf-raise": [
     "Elevación de talón a una pierna",
-    "Eleva el talón del pie de apoyo."
+    "Eleva el talón del pie de apoyo.",
+    "Sitúate junto a una pared y pasa el peso a un pie."
   ],
   "single-leg-chair-squat": [
     "Sentadilla a silla a una pierna",
-    "Baja hacia la silla sobre una pierna."
+    "Baja hacia la silla sobre una pierna.",
+    "Colócate de espaldas a una silla firme y adelanta un pie."
   ],
   "single-leg-glute-bridge": [
     "Puente a una pierna",
-    "Eleva la pelvis apoyando un solo pie."
+    "Eleva la pelvis apoyando un solo pie.",
+    "Túmbate boca arriba con una rodilla doblada y el otro pie elevado."
   ],
   "skater-hop": [
     "Salto de patinador",
-    "Salta lateralmente alternando los apoyos."
+    "Salta lateralmente alternando los apoyos.",
+    "Flexiona ligeramente las rodillas y apoya el peso sobre un pie."
   ],
   "skull-crusher": [
     "Extensión de tríceps tumbado",
-    "Flexiona los codos y vuelve a extenderlos."
+    "Flexiona los codos y vuelve a extenderlos.",
+    "Túmbate en el banco y sujeta la barra sobre el pecho."
   ],
   "yoga-sphinx": [
     "Postura de la esfinge",
-    "Boca abajo, apoya los antebrazos y eleva el pecho."
+    "Boca abajo, apoya los antebrazos y eleva el pecho.",
+    "Túmbate boca abajo con los codos debajo de los hombros."
   ],
   "band-chest-press": [
     "Press de pecho con banda",
-    "Empuja la banda hacia delante."
+    "Empuja la banda hacia delante.",
+    "Pasa la banda por detrás de la espalda y sujeta los extremos."
   ],
   "standing-calf-raise": [
     "Elevación de talones de pie",
-    "Sube los talones contra la resistencia."
+    "Sube los talones contra la resistencia.",
+    "Ajusta los apoyos de los hombros y coloca los pies en la plataforma."
   ],
   "floor-calf-raise": [
     "Elevación de talones en el suelo",
-    "Eleva ambos talones y baja lentamente."
+    "Eleva ambos talones y baja lentamente.",
+    "De pie, apoya las manos en la pared para mantener el equilibrio."
   ],
   "standing-glute-kickback": [
     "Patada de glúteo de pie",
-    "Extiende una pierna hacia atrás."
+    "Extiende una pierna hacia atrás.",
+    "Colócate de frente a la pared y pasa el peso a una pierna."
   ],
   "standing-hamstring-stretch": [
     "Estiramiento de isquiotibiales",
-    "Inclina el torso desde la cadera hacia la pierna extendida."
+    "Inclina el torso desde la cadera hacia la pierna extendida.",
+    "Adelanta un pie y mantén el talón apoyado."
   ],
   "standing-overhead-press": [
     "Press militar de pie",
-    "Empuja la barra hacia arriba."
+    "Empuja la barra hacia arriba.",
+    "De pie, toma la barra a la altura superior del pecho."
   ],
   "standing-quad-stretch": [
     "Estiramiento de cuádriceps",
-    "Acerca el talón al glúteo con una mano."
+    "Acerca el talón al glúteo con una mano.",
+    "Sitúate frente a una pared y apoya una mano para equilibrarte."
   ],
   "straight-arm-pulldown": [
     "Jalón de brazos rectos",
-    "Lleva el agarre hacia los muslos."
+    "Lleva el agarre hacia los muslos.",
+    "Coloca una barra recta en la polea alta."
   ],
   "sumo-squat": [
     "Sentadilla sumo",
-    "Separa los pies y flexiona las rodillas."
+    "Separa los pies y flexiona las rodillas.",
+    "Separa los pies y orienta las puntas ligeramente hacia fuera."
   ],
   "yoga-supported-bridge": [
     "Puente con apoyo",
-    "Descansa la pelvis sobre el soporte."
+    "Descansa la pelvis sobre el soporte.",
+    "Túmbate boca arriba con un soporte firme al alcance."
   ],
   "t-bar-row": [
     "Remo en barra T",
-    "Acerca las asas al torso."
+    "Acerca las asas al torso.",
+    "Coloca un extremo de la barra en el anclaje y sujeta el otro."
   ],
   "yoga-toe-taps": [
     "Toques de punta",
-    "Boca arriba, baja un pie cada vez."
+    "Boca arriba, baja un pie cada vez.",
+    "Túmbate boca arriba con las caderas y las rodillas flexionadas."
   ],
   "toe-touch-crunch": [
     "Abdominal con toque de pies",
-    "Eleva los hombros y alcanza los pies."
+    "Eleva los hombros y alcanza los pies.",
+    "Túmbate boca arriba y eleva las piernas."
   ],
   "triceps-pushdown": [
     "Extensión de tríceps en polea",
-    "Empuja el agarre hacia abajo."
+    "Empuja el agarre hacia abajo.",
+    "Coloca una barra corta en la polea alta y sujétala con ambas manos."
   ],
   "upright-row": [
     "Remo al mentón",
-    "Eleva los codos hacia los lados."
+    "Eleva los codos hacia los lados.",
+    "Sujeta una barra ligera delante de los muslos."
   ],
   "v-up": [
     "Abdominal en V",
-    "Eleva el torso y las piernas a la vez."
+    "Eleva el torso y las piernas a la vez.",
+    "Túmbate boca arriba con los brazos extendidos."
   ],
   "walking-lunge": [
     "Zancada caminando",
-    "Da un paso amplio y flexiona ambas rodillas."
+    "Da un paso amplio y flexiona ambas rodillas.",
+    "Ponte de pie con una mancuerna a cada lado y espacio delante."
   ],
   "wall-calf-stretch": [
     "Estiramiento de gemelo en pared",
-    "Mantén el talón trasero apoyado."
+    "Mantén el talón trasero apoyado.",
+    "Apoya las manos en la pared y lleva un pie atrás."
   ],
   "yoga-wall-dog": [
     "Perro en pared",
-    "Apoya las manos en la pared y lleva la cadera atrás."
+    "Apoya las manos en la pared y lleva la cadera atrás.",
+    "Colócate frente a una pared con los pies separados."
   ],
   "wall-push-up": [
     "Flexión en pared",
-    "Acerca el pecho a la pared y empuja."
+    "Acerca el pecho a la pared y empuja.",
+    "Apoya las manos en la pared a la altura del pecho."
   ],
   "wall-slide": [
     "Deslizamiento en pared",
-    "Desliza los brazos por la pared."
+    "Desliza los brazos por la pared.",
+    "Colócate contra una pared con los brazos flexionados."
   ],
   "wide-push-up": [
     "Flexión amplia",
-    "Separa las manos y baja el pecho."
+    "Separa las manos y baja el pecho.",
+    "Empieza en plancha alta con las manos más separadas que los hombros."
   ],
   "worlds-greatest-stretch": [
     "Estiramiento global en zancada",
-    "Desde una zancada larga, gira el pecho."
+    "Desde una zancada larga, gira el pecho.",
+    "Da un paso largo hacia delante y apoya las manos junto al pie adelantado."
   ]
 }
