@@ -1,0 +1,8 @@
+PressLab food lookup and meal photo suggestions
+USDA FoodData Central, FNDDS 2021–2023, October 2024 release. https://fdc.nal.usda.gov/
+Product lookups provided by Open Food Facts contributors under ODbL. https://world.openfoodfacts.org/
+Food-101 MobileNet V2 by AlexKoff88, Apache 2.0. PressLab converted the trained PyTorch checkpoint to ONNX for browser inference. https://huggingface.co/AlexKoff88/mobilenet_v2_food101/tree/7d05d3878ee7f2aad7ad159018a8e5fdb4953d41
+Food-101 class names in dataset order. https://huggingface.co/onnx-community/swin-finetuned-food101-ONNX
+ZXing JS library, Apache 2.0. https://github.com/zxing-js/library
+ONNX Runtime Web 1.17.3, Microsoft Corporation, MIT. See onnx-license.txt.
+fflate, MIT. See fflate-license.txt.
