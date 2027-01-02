@@ -6,9 +6,20 @@
 <meta name="theme-color" content="#15171b">
 <meta name="robots" content="noindex,nofollow">
 <title>Exercise library · PressLab</title>
+<script>
+if (!location.hash && !location.search) {
+  try {
+    const saved = JSON.parse(localStorage.getItem("presslab.training.v1") || "null")
+    if (!saved || saved.active || saved.calendar?.length || saved.onboarding?.status === "draft") {
+      sessionStorage.removeItem("presslab.plan-day")
+      location.replace("./train.html")
+    }
+  } catch {}
+}
+</script>
 <link rel="icon" href="./mark.svg">
 <link rel="stylesheet" href="./directory.css?v=134b3abb0ed6">
-<script defer src="./directory.js?v=7a6fc3dcc9ac"></script>
+<script defer src="./directory.js?v=6bd7d75a76a6"></script>
 <link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./presslab-180.png"><meta name="apple-mobile-web-app-title" content="PressLab"><meta name="mobile-web-app-capable" content="yes"></head>
 <body>
 <header><div><img src="./mark.svg" alt="" width="34" height="34"><strong>PRESSLAB</strong>
